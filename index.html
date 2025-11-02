@@ -28,16 +28,50 @@
       }
       a {
         color: #77f;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
       }
       hr {
         border: none;
         border-top: 1px solid #333;
         margin: 3rem 0;
       }
+      .toc {
+        margin-bottom: 3rem;
+        padding: 1rem 1.5rem;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 1rem;
+      }
+      .toc h2 {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+      }
+      .toc ul {
+        list-style: none;
+        padding-left: 1rem;
+        margin: 0;
+      }
+      .toc li {
+        margin: 0.3rem 0;
+      }
     </style>
   </head>
   <body>
-    <h1>Polymorph 개인정보 처리방침</h1>
+    <h1>Polymorph Policies</h1>
+    <p>Welcome to the official policy and support page for Polymorph.</p>
+
+    <div class="toc">
+      <h2>📑 Table of Contents</h2>
+      <ul>
+        <li><a href="#privacy">Privacy Policy / 개인정보 처리방침</a></li>
+        <li><a href="#support">Support / 문의</a></li>
+      </ul>
+    </div>
+
+    <!-- ================= PRIVACY SECTION ================= -->
+    <h1 id="privacy">Polymorph 개인정보 처리방침</h1>
     <p>Polymorph는 사용자의 개인정보를 수집하거나 저장하지 않습니다.</p>
 
     <h2>1. 데이터 수집</h2>
@@ -88,7 +122,8 @@
 
     <hr />
 
-    <h1>Support / 문의</h1>
+    <!-- ================= SUPPORT SECTION ================= -->
+    <h1 id="support">Support / 문의</h1>
     <p>
       If you have any questions or need help with Polymorph, please feel free to
       contact us.
